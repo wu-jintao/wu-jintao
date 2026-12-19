@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Tiles">
+<title>Tiles</title>
+<defs><clipPath id="frame"><rect width="24" height="24" rx="2"/></clipPath></defs>
+<style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#frame)"><g shape-rendering="crispEdges"><path fill="#192444" d="M1 3H3V1H21V3H23V21H21V23H3V21H1Z"/><path fill="#ffc177" d="M3 4h18v16h-18z"/><path fill="#fff4b2" d="M13 7h4v1h-4zM12 8h6v1h-6zM12 9h6v1h-6zM12 10h6v1h-6zM13 11h4v1h-4z"/><path fill="#e86856" d="M3 14H5V12H7V10H9V8H11V10H13V12H15V14H21V20H3Z"/><path fill="#5d467d" d="M3 18H8V16H12V14H15V12H18V10H20V9H21V20H3Z"/><path fill="#392d57" d="M3 16H6V17H11V19H14V20H3Z"/><path fill="#192444" d="M11 3h1v18h-1z"/><path fill="#192444" d="M3 11h18v1h-18z"/></g></g></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Event stream">
+<title>Event stream</title>
+<defs><clipPath id="frame"><rect width="24" height="24" rx="2"/></clipPath></defs>
+<style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#frame)"><g shape-rendering="crispEdges"><path fill="#192444" d="M1 3H3V1H21V3H23V21H21V23H3V21H1Z"/><path fill="#3b6b92" d="M4 4h16v2h-16z"/><path fill="#ffbb67" d="M4 4h2v2h-2z"/><path fill="#63decf" d="M7 4h2v2h-2z"/><path fill="#63decf" d="M5 9H7V10H9V12H11V14H9V16H7V17H5V15H7V14H8V12H7V11H5Z"/><path fill="#bcf9ed" d="M12 15h7v2h-7z"/></g></g></svg>
